@@ -1,0 +1,218 @@
+{
+  "features": [
+    {
+      "id": 1,
+      "icon": "📊",
+      "title": "Seguimiento en Tiempo Real",
+      "description": "Mira cuántos carros hay en fila y el estado de cada lavado desde cualquier lugar."
+    },
+    {
+      "id": 2,
+      "icon": "💬",
+      "title": "WhatsApp Automático",
+      "description": "Notifica al cliente automáticamente cuando su vehículo esté listo para recoger."
+    },
+    {
+      "id": 3,
+      "icon": "👥",
+      "title": "Comisiones",
+      "description": "Cálculo exacto de lo que gana cada lavador sin errores manuales."
+    },
+    {
+      "id": 4,
+      "icon": "🧾",
+      "title": "Tickets Bluetooth",
+      "description": "Imprime comprobantes de ingreso y facturas desde tu celular a cualquier impresora térmica."
+    },
+    {
+      "id": 5,
+      "icon": "💳",
+      "title": "POS + Inventario",
+      "description": "Vende productos y controla tu stock de insumos de forma integrada."
+    },
+    {
+      "id": 6,
+      "icon": "🎁",
+      "title": "Fidelización",
+      "description": "Premia a tus clientes frecuentes con el 10º lavado gratis de forma automática."
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "text": "Antes cerraba caja con un cuaderno y siempre había diferencias. Con DaliWash, el cierre es automático y ahora sé exactamente cuánto entra cada día. Se paga solo.",
+      "author": "Carlos Ramírez",
+      "company": "AutoBrilla Express",
+      "city": "Medellín",
+      "avatar": "CR",
+      "color": "#EC4899"
+    },
+    {
+      "id": 2,
+      "text": "DaliWash nos ayudó desde el día 1 de operación, y es la pieza clave de nuestra operación. No imagino manejar el lavadero sin esta herramienta.",
+      "author": "Luis Moreno",
+      "company": "Aqua Premium Car",
+      "city": "Bogotá",
+      "avatar": "LM",
+      "color": "#3B82F6"
+    },
+    {
+      "id": 3,
+      "text": "Lo que más me gustó es que mis clientes reciben un WhatsApp cuando su carro está listo. Eso nos hizo ver mucho más profesionales y los clientes repiten.",
+      "author": "Andrea Velásquez",
+      "company": "Splash Wash Center",
+      "city": "Cali",
+      "avatar": "AV",
+      "color": "#10B981"
+    },
+    {
+      "id": 4,
+      "text": "Tengo 3 lavadores y antes las comisiones eran un drama cada semana. Ahora el sistema las calcula solo y ellos mismos revisan sus números. Cero discusiones.",
+      "author": "Jorge Peña",
+      "company": "LavadoYA",
+      "city": "Bucaramanga",
+      "avatar": "JP",
+      "color": "#F59E0B"
+    },
+    {
+      "id": 5,
+      "text": "Puedo revisar todo desde mi celular sin estar en el lavadero. Los sábados ya no tengo que ir a supervisar porque veo los números en tiempo real. Recuperé mis fines de semana.",
+      "author": "María Fernanda López",
+      "company": "Clean & Shine Auto Spa",
+      "city": "Barranquilla",
+      "avatar": "MF",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": 6,
+      "text": "Llevamos 4 meses con DaliWash y el robo hormiga se eliminó por completo. Antes perdíamos $1.500.000 al mes. Ahora todo queda en el sistema.",
+      "author": "Diego Castañeda",
+      "company": "ProWash Colombia",
+      "city": "Pereira",
+      "avatar": "DC",
+      "color": "#EF4444"
+    }
+  ],
+
+  "plans": [
+    {
+      "id": 1,
+      "name": "Básico",
+      "price": 80000,
+      "description": "Ideal para iniciar y ordenar una sola sede.",
+      "featured": false,
+      "yearlyDiscount": 192000,
+      "features": [
+        "1 sede",
+        "1 administrador",
+        "Hasta 2 operativos",
+        "Hasta 4 estaciones de lavado",
+        "Seguimiento al cliente y WhatsApp",
+        "POS, inventario, gastos y reportes base",
+        "Acompañamiento inicial guiado"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Profesional",
+      "price": 120000,
+      "description": "Para lavaderos en crecimiento con mayor flujo y más equipo.",
+      "featured": true,
+      "yearlyDiscount": 288000,
+      "features": [
+        "1 sede",
+        "Hasta 3 administradores",
+        "Hasta 8 operativos",
+        "Hasta 10 estaciones de lavado",
+        "Seguimiento al cliente y WhatsApp",
+        "Reportes avanzados de productividad"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Empresarial",
+      "price": 200000,
+      "description": "Para operaciones de alto volumen o dueños de múltiples sedes.",
+      "featured": false,
+      "yearlyDiscount": 480000,
+      "features": [
+        "Gestión Multi-sede centralizada",
+        "Consolidado financiero global por sede",
+        "Roles y usuarios ampliados",
+        "Reportes ejecutivos y métricas avanzadas",
+        "Permisos avanzados por operación",
+        "Seguimiento al cliente y WhatsApp",
+        "Acompañamiento inicial y soporte dedicado",
+        "Integraciones y evolución a la medida"
+      ]
+    }
+  ],
+
+  "faqs": [
+    {
+      "id": 1,
+      "question": "¿Qué es DaliWash y para quién está diseñado?",
+      "answer": "DaliWash es un software para lavadero de carros diseñado específicamente para dueños de autolavados en Colombia. Permite controlar ingresos, comisiones de lavadores, inventario, gastos y fidelización de clientes desde un celular o computador, sin necesidad de papel ni cuadernos. Funciona para lavaderos de cualquier tamaño: desde un solo punto hasta cadenas con múltiples sedes."
+    },
+    {
+      "id": 2,
+      "question": "¿Cómo ayuda DaliWash a prevenir el robo hormiga en mi lavadero?",
+      "answer": "DaliWash registra cada servicio en tiempo real con el nombre del lavador, tipo de servicio y monto cobrado. Al final del día, el sistema cruza automáticamente los servicios realizados contra el efectivo recaudado, detectando cualquier inconsistencia al instante. Además, el cierre de caja digital elimina el conteo manual y genera reportes que puedes revisar desde tu celular, estés o no estés en el lavadero."
+    },
+    {
+      "id": 3,
+      "question": "¿Puedo controlar mi lavadero desde el celular sin estar presente?",
+      "answer": "Sí. DaliWash funciona 100% en la nube. Desde tu celular puedes ver en tiempo real cuántos carros hay en fila, qué lavador está atendiendo cada vehículo, los ingresos del día y el estado del inventario. Recibes notificaciones automáticas de cada servicio completado. Es como tener cámaras de seguridad financieras en tu bolsillo."
+    },
+    {
+      "id": 4,
+      "question": "¿Necesito descargar una aplicación?",
+      "answer": "No. DaliWash funciona 100% desde el navegador de tu celular o computador. No necesitas instalar nada. Solo ingresa a tu cuenta desde cualquier dispositivo con internet y empieza a gestionar tu lavadero al instante."
+    },
+    {
+      "id": 5,
+      "question": "¿Cómo funcionan las notificaciones automáticas por WhatsApp?",
+      "answer": "Cuando un lavador marca un vehículo como 'listo', DaliWash envía automáticamente un mensaje de WhatsApp al dueño del carro con un link de seguimiento en tiempo real. El cliente puede ver fotos del vehículo y el estado del servicio sin necesidad de llamar."
+    },
+    {
+      "id": 6,
+      "question": "¿DaliWash sirve para lavaderos con múltiples sedes?",
+      "answer": "Sí. Con el plan Empresarial puedes gestionar operaciones de alto volumen con roles y permisos avanzados. Cada sede opera de forma independiente con su propio inventario, gastos y reportes, pero tú tienes visibilidad total desde un solo panel."
+    }
+  ],
+
+  "painPoints": [
+    {
+      "id": 1,
+      "icon": "📞",
+      "title": "Tus clientes te llaman",
+      "description": "El teléfono no para de sonar con clientes preguntando '¿ya está listo mi carro?'. Pierdes horas contestando llamadas en lugar de supervisar la calidad del lavado o atender al equipo."
+    },
+    {
+      "id": 2,
+      "icon": "💰",
+      "title": "Pagos confusos",
+      "description": "El descuadre de caja al final del día es un dolor de cabeza constante. Mezclas efectivo, Nequi, transferencias y tarjetas — y nunca terminas de saber si te falta dinero o solo está mal anotado."
+    },
+    {
+      "id": 3,
+      "icon": "👁️",
+      "title": "Cero visibilidad",
+      "description": "No sabes qué lavador es más eficiente, cuál es tu servicio más rentable, ni cuáles son las horas pico de tu negocio. Tomas decisiones a ciegas, basadas en intuición y no en datos reales."
+    },
+    {
+      "id": 4,
+      "icon": "🔒",
+      "title": "Robo hormiga invisible",
+      "description": "No sabes si los ingresos del día cuadran con los servicios realizados. El efectivo se pierde sin control: servicios no registrados, descuentos no autorizados, propinas que aparecen y desaparecen."
+    }
+  ],
+
+  "stats": {
+    "users": "1M+",
+    "retention": "94%",
+    "avgSavings": "15 horas/semana",
+    "fraudReduction": "90%"
+  }
+}

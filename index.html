@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaliWash | Software para Lavadero de Carros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Satoshi:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <span class="logo-icon">🧼</span>
+                <span class="logo-text">DaliWash</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#features" class="nav-link">Características</a>
+                <a href="#pricing" class="nav-link">Planes</a>
+                <a href="#testimonials" class="nav-link">Testimonios</a>
+            </div>
+
+            <button class="btn-primary">Solicitar Demo</button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Tu lavadero de carros, bajo control.</h1>
+            <p class="hero-subtitle">Automatiza ingresos, comisiones y notificaciones a clientes. Controla todo desde tu celular, sin papel ni discusiones.</p>
+            <button class="btn-primary btn-lg">Solicitar Demo Gratis</button>
+        </div>
+
+        <!-- Dashboard Preview Card -->
+        <div class="dashboard-preview">
+            <div class="dashboard-header">
+                <div class="dashboard-title">Ingresos Hoy</div>
+                <div class="trend-badge">
+                    <span class="trend-icon">📈</span>
+                    <span class="trend-value">+15.2%</span>
+                </div>
+            </div>
+
+            <div class="dashboard-metrics">
+                <div class="metric">
+                    <div class="metric-value" data-value="1450000">$1.450.000</div>
+                    <div class="metric-label">Ingresos</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value" data-value="32">32</div>
+                    <div class="metric-label">Lavados</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value" data-value="4">4</div>
+                    <div class="metric-label">Suscripciones</div>
+                </div>
+            </div>
+
+            <div class="dashboard-notifications">
+                <div class="notification-item">
+                    <span class="notification-icon">🚗</span>
+                    <div>
+                        <div class="notification-title">Lavado Premium</div>
+                        <div class="notification-subtitle">Juan P. - Jeep Grand Cherokee</div>
+                    </div>
+                </div>
+                <div class="notification-item">
+                    <span class="notification-icon">✅</span>
+                    <div>
+                        <div class="notification-title">Vehículo Listo</div>
+                        <div class="notification-subtitle">Notificación enviada a cliente</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAIN POINTS SECTION -->
+    <section class="pain-points">
+        <div class="container">
+            <h2 class="section-title">¿Por qué la mayoría de lavaderos se pierden dinero?</h2>
+            <p class="section-subtitle">Más del 80% de los autolavados en Colombia operan sin sistema. Eso tiene un costo real.</p>
+
+            <div class="pain-grid" id="painPoints"></div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Todo lo que necesitas</h2>
+            <p class="section-subtitle">Un sistema diseñado para resolver los problemas reales de tu negocio.</p>
+
+            <div class="features-grid" id="featuresGrid"></div>
+        </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+    <section class="process">
+        <div class="container">
+            <h2 class="section-title">Tan fácil como 1, 2, 3</h2>
+            <p class="section-subtitle">Comienza en minutos, no en semanas.</p>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Registra</h3>
+                    <p>Escanea la placa o ingresa datos del vehículo</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Asigna</h3>
+                    <p>Selecciona lavador e inicia cronómetro automático</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Notifica</h3>
+                    <p>Cliente recibe WhatsApp automático cuando está listo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Planes que crecen con tu negocio</h2>
+            <p class="section-subtitle">Sin cláusulas de permanencia. Cancela cuando quieras.</p>
+
+            <div class="pricing-grid" id="pricingGrid"></div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Escucha a nuestros clientes</h2>
+            <p class="section-subtitle">Dueños de lavaderos en toda Colombia confían en DaliWash.</p>
+
+            <div class="testimonials-slider" id="testimonialsGrid"></div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="faq-list" id="faqList"></div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>¿Listo para transformar tu lavadero?</h2>
+            <p>Agenda una demo gratuita en 5 minutos. Sin tarjeta de crédito requerida.</p>
+            <button class="btn-primary btn-lg">Quiero mi Demo Gratis</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>DaliWash</h4>
+                    <p>Software diseñado en Colombia, para lavaderos colombianos.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="#features">Características</a></li>
+                        <li><a href="#pricing">Planes</a></li>
+                        <li><a href="#testimonials">Testimonios</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:contacto@dalioss.com">contacto@dalioss.com</a></li>
+                        <li><a href="tel:+573236696888">+57 323 669 6888</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 DaliWash. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
